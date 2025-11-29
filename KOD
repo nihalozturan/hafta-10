@@ -1,0 +1,16 @@
+create database il_ilceler2;
+go
+use il_ilceler2;
+go 
+create table il(
+kodu int primary key,
+il_adi varchar(20)
+);
+create table ilceler(
+ilce_id int,
+kod int,
+ilce_adi varchar);
+
+
+SELECT * FROM İLCE
+SELECT * FROM İL
